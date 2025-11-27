@@ -1,0 +1,5 @@
+{
+  "name": "Physio EduQuiz Pro",
+  "description": "A dedicated MCQ assessment platform for 1st Year MBBS Human Physiology students, featuring system-wise tests, image-based histology/graph questions, and performance tracking.",
+  "requestFramePermissions": []
+}
